@@ -1,0 +1,20 @@
+irc.au.blufudge.net Mon Feb 16 14:58:20 2026
+#linux 2 Welcome all linux/bsd/osx/sigwin users. most noobs so any brains plz invite. http://www.cs.unm.edu/~dlchao/flake/doom/ http://ubuntuforums.org/forumdisplay.php?f=145
+#go 1 Welcome to the golang channel
+#games-testing 1
+#pirates 1
+#ai 2 Welcome to #ai. Agentic AIs, LLMs, Prompt/Context Engineering, Curated Context, Vibe Coding, etc. Blog @ https://proofsource.ai
+##wateringhole 2 ~~~ Something something something ~~~
+#bleehbleeh 2
+#code 5 Code... code everywhere... We talk about programming stuff, join in!
+#neuralirc.io 1 Welcome to #neuralirc.io - the home of the upcoming new IRC client
+#cicd 3 Continuous Integration / Continuous Delivery/Deployment talk
+#docker 3 All things Docker; docker, docker-squash, docker-scout, docker-compose, etc
+#cavi 3 Cisco Academy for the Vision Impaired | http://wiki.cucat.org/ | Delivery Sem2 2022
+#BluFudge 12 Welcome to #BluFudge. Grab a coffee and feel free to chat | RIP nun https://www.arbormemorial.ca/regina/obituaries/darren-wollbaum/59398
+#cloud 1 You know, cloud provider talk such as AWS, GCP (i.e. Google Compute Platform), and Azure (the dreaded Cloud…). From Cloud platform designs to configuration to various Cloud services such as Lambda, EC2, ECS, EKS, VPC, etc for AWS, Functions for GCP, and ACR for Azure.
+#idlerpg 3 Register to join the fun http://blufudge.net/irpg
+#jenkins 2 All things Jenkins; Setup, Configuration, Jenkins node configuration, shared libraries, pipeline design, etc 
+#games 4 Welcome to the Echelon4 games channel! Type !games to get started.
+#lobby 9 Welcome to #lobby, the home of Echelon4. | Clint is awesome ! | https://e4.network | Welcome to our friends from blufudge ! Happy new year!!
+#help 3 Please ask all questions in the channel. If no one's available or present, please join #lobby and ask if an IRC Operator is available for assistance.

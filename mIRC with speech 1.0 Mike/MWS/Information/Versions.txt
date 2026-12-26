@@ -1,0 +1,218 @@
+---What's new in mIRC with speech 1.0---
+Now NVDA support thanks to TSP for writing the dll to interface with MmIRC.
+Updated to mIRC cabinet 7.19
+new /max command, which maximizes mirc. This also is done on start of mIRC
+New CTCP ClientINFO CTCP event, shows someone requesting what MWS responds to.
+Speech ctcp requests changed from the old global ignore so now requests for old clients will report the opposite.
+moved darkengine and jfwapi.dll to DLLs folder
+New Intro.mp3 sound developped by Kyp for mIRC With Speech, http://fsnkyp.webs.com/ 
+All channel or private message text and actions will speak in lowercase. No more laughing out loud sounding like  laUghIng oUt loUd.
+New daytime script, MWS notices the time of day and instead of saying AM/PM will say morning, afternoon or evening. It considers evening after 6pm.
+Hash tables storing MWS variables now, speeding up the script and less read writes from disk.
+
+
+---What's new in mIRC with speech 0.8---
+
+Speech has been completely rewritten, now use dll file to interface with speech 
+Disabled speech now moved to hash tables, thanks to Tw|tch for working out the meow checks and contributing code.
+SSL support, just ask IRCOps if they have SSl <secure socket layers> support
+mIRC upgraded to mIRC 6.17
+Memoserv script fixed, thanks to Redneck for reporting it.
+Server lag included, thanks to Jedi for donating.
+Now using latest beta of DarkEngineX, look down for http and credits.
+Three color schemes added, thanks to Emlo
+Sound volume lowered, was too loud, also use mp3 now instead of large wav
+As requested script advertising removed, thanks to those who were civil about it.
+Add group for talker, now can enable/disable, disabled by standard thanks to Gina for suggesting.
+Moved sound menu items into seporate menu.
+Huge changes in raw and messages that are now read out to users. including notify messages thanks to PJ for reporting.
+DCC bug fixed, thanks to those who reported problems.
+Slight changes to speech enable/disable messages.
+All enable/disable menu items rewritten to display the available option
+IRCop popups adjusted for appropriate user modes
+*** mIRC Without Speech
+Own name prefix turned on, switchbar and toolbars activated
+Color schemes added as mentioned above.
+Timestamps enabled.
+
+mIRC with speech is now offered in a new lite edition.
+Download mIRC With Speech Lite today, the scripts, no mirc.exe or ssl dll's.
+BluFudge.COM  SSL option added to server list
+Window eyes fully supported, look in speech menu to switch between jaws and window eyes
+New intro sound added
+Sounds back to wav files, thanks for suggestions.
+The script might be a little bigger due to sounds but you can put your own sound files in placement of what's there already if you so wish.
+Sounds  added for lots of actions now, check Sounds menu for options.
+CTCP events fixed and rewritten
+CTCP events added for FreedomChat compatibility with private chats, thanks for assisting terminater.
+The /OStat alias is now called /power, server stats
+fixed occasional inability to send messages while channel speech was disabled
+/MOTD alias added, no longer receive it when you connect.
+Level users halted on connect, designed to maximize speech speed when connecting, only a basic stats report is available for the first 30 seconds of connection time.
+Menu's rewritten
+°  added to indicate menu's that have sub menu's
+Menu shortcuts added, jaws users as mirc with speech does not yet include scripts the menu hotkey will not be spoken. Use your common sense.
+¦ added for end of menu's no longer get lost in menu's
+Your commands menu now renamed to mIRC with speech menu, alt M will take you there.
+DNS bug fixed
+HelpModes added , written by Redneck, great job Redneck
+server notice script uncommented, oops
+All new improoved server notices, a must for all IRCOps,  mIRC without speech including a comprahensive dialog box.
+Thanks to redneck.
+notify typo fixed
+more raw entries added which simplify MIrc standard output
+Ident added to whois output, thanks to Mike (foxwarrior) for reporting. Non working items removed from DarkEngineX menu, thanks to default for reporting.
+/Names fixed to report names in status window again.
+When joining a channel the /names will not report the nicknames in the channel, just how many u users on channel.
+Text and actions in channels now spoken will not speak the number sign, e.g #BluFudge is spoken BluFudge instead.
+Server list added, now you can have a custom list of where you are connected to and jump straight to any connection window closes automatically once used.
+New /switch alias added, /switch shows you where you are connected to
+ /serverList will print up your active connections in a list box.
+/serverList -A will show people in the channel where you are connected to and
+/serverList -S rints it up in your status window.
+More on /switch in frequently asked questions.
+Fixed channel list sound to only play once
+aliases added for speech echo, more compatible now with non speech version
+fixed away bug
+Away alias changed if you are already away changing your message, also in the message is what time you left.
+moved some user info items into seporate sub menu
+fixed a getkey oper item
+widened nicklist
+Speaks the channel name with each message only when that channel window does not have focus. Suggested by LJ the DJ
+added input text option, now can choose if jaws says what you type 
+Fixed away and message all servers bug
+Away back popup now includes your away message
+AWhen returning from away you dont get flooded
+Enhanced server notices
+Added server stats script, how many servers/channels i'm on.
+Escape key disabled to minimize windows, found by terminater, thanks.
+Global dialog fixed properly
+Global now displays bots and ircops
+Global who listbox renamed due to bug, thanks to PJ for reporting.
+who replies added to be very clear
+mIRC updated to new 6.21 version, nicklist popups now work.
+Scriptts editor now in full screen.
+Script error when user quits in mIRC without speech thanks to Emlo for reporting.
+
+
+Special thanks to redneck who developped rawmodes help modes script, serverlist and switch alias. 
+Has been a big contributor  to mIRC With Speech.
+
+
+We welcome suggestions, please be aware though we try to develop this script to be good for everyone your suggestion may not always be implemented.
+If it is our mistake, or something we have not anticipated, you will see it in the next version, and you will receive credit.
+
+
+Whats new --- mIRC with speech 0.7
+***
+modified December 2005
+***
+mIRC with speech 0.6 as well as previous version were a bit dodgy, in fact when it was put up to download I had the JFW.MRC script in the wrong folder.  Now I use beta testers and hope that most problems will be ironed out.
+
+Beta testers:
+Babyboy
+Smiley
+and eventually Jasont308.
+Thanks for your patience and efforts.
+
+Coders:
+Fudge began work on what is now known as mIRC with speech, major contributors have been:
+ApacheAh64D /Tom
+Dirty100/BurnInMyFlames
+MCJedi contributed some code as well, MCJedi you are an awesome coder and good luck with the famous KickWars you run.
+
+***
+
+Anyway enough of the brief overview, whats new in this version:
+
+The JFW.MRC has been completely rewritten including alot of specifically coded raw events, it is capable of delivering most information you need both as users or IRC operators.
+Also the mirc speech window has been completely rewritten and recoded by ApacheAh64D , the script couldn't have come this far without him being onboard.
+
+mIRC with speech now supports simple function key triggers to enable/disable all speech, channel speech and speech for a whole server as has been requested since version 0.4, well guys it has been done now, enjoy.
+Triggered with f5/f6 control f5/control f6 and shift f5/shift f6.
+A list of currently ignored channels is available as well as the choice to announce your speech status in channel.
+
+Talker.MRC
+You've proabbly heard of speech replacement systems or someone saying, "oh yer that's my talker".  This will replace for example lol with laughin' out loud. Unlike some scripts you may have used this replaces the word lol anywhere in a sentence and not just the first word.
+
+Start.MRC
+
+This is a script that has been written to ask you if you would like to run the mirc speech plug-in, some users can use this color scheme easier and may not at this stage wish to use jaws. We can now offer the choice to have the prompt everytime u load mIRC with speech, this can be found in the speech options menu under Your commands.
+
+Aliases.MRC
+
+These are shortcuts that you can use to perform everyday tasks, we've tried to make them common sense but for a detailed list plz feel free to read through the script files in scripts editor, just pull down the view menu and you will see all the scripts loaded with explanations.
+Inviting into channel
+You can just use /i nickname to invite someone into your channel now, as long as you have the right ops.
+
+VERSION
+To check what version of IRC client someone is using, if it would be epic or mIRC with speech or thousands more, just type /v nickname.
+
+Channel invite
+When you are invited to a channel you can push F3 to accept, mIRC with speech will tell you this and also the command mIRC uses to do it also.
+
+Clear window
+You can choose at anytime to clear the text in the window by simply pushing F2, if you decide you want to clear every window on the server you are on you may push Shift F2 to do so.
+
+You can check to see if someone has got there speech turned on as well as some other clients that implement Global Ignore, just type /GI nickname or you can also find the same function under Your Commands, CTCP  menu.
+
+Also Aliases.MRC has some speech aliases such as secho, mecho mircsay and a few more. As mentioned above if you know scripting you can read through these yourself.
+
+Sounds.MRC
+
+Some basic sounds for people joining and parting channels, openning and closing private windows and a few more.
+You can enable and disable these sounds from Your commands, sounds menu.
+
+Tools.MRC 
+
+This script has several things in it, again read through for explanations of each script, not all will be included in the whats new text file.
+All server notices now go into the status window.
+
+Sounds for /knock, when you try to join Invite only channels mIRC with speech automatically knocks requesting for an invite.
+
+Ops who recieve knocks on invite only channels get a sound as well as the knock.
+
+Sounds implemented for recieving of memos.
+
+A caps lock warning has now been implemented in mIRC with speech written by Dirty100, thanks heaps Dirty this is great.
+A basic spamblocker and advertiser have been included as well as a DCC status script written by MCJedi.
+When your nick becomes a guest mIRC with speech takes the liberty of changing your nick to your alternate nick for you, who likes being a guest anyway.
+
+
+Misc.MRC
+
+This has in it a script you may choose to use for automatically identifying or opering when you join servers, its commented by standard and does have instructions on how to use it.
+Some people like to use the perform function available in mIRC or just to type their passwords in automatically.  If you want to use this just for joining channels you might want to look in the favourites menu in mIRC as that can do a much better job and is easier to manage.
+
+Your commands.MRC
+
+This has undergone huge changes, the menu popups have been rewritten to be alot easier to find as well as understand to those who are not familiar with services to much. As alot of the blind and visually impaired community stick to a handful of servers generally these popups have been written with KickServices in mind. KickServices is an IRC services package usually chosen by these networks, written by Thilo.
+Your commands menu has a stats package script called DarkEngineX, this is an included script and in no way has been written by coders of mIRC with speech, the entire script can be found at http://www.darkengine.net/.
+It provides stats such as CPU information, main board and video card specs as well as alot of other really cool stuff.
+
+Also for IRC Ops there are oper menus available once you successfully oper, basic menu pacakages include Services-admin commands in unreal, auspice/KickServices and anope commands.
+
+Who.MRC
+
+There is a global users menu item under Your commands, this will get the /who information from a server and put it into a dialog box, from the list you may choose to invite someone into your current channel if you have correct op status. You may also open query windows, send pages, whois and check GI status.
+Also you can list IRC operators on the server and get a list of bots.
+Currently aware that the bot list may not always work.
+
+Explore both, your commands menu as well as the nick list menu in channel.
+To get to nick list just push tab, and arrow to the nickname and push space on the nickname you wish to perform actions
+
+***
+Hopefully that will bring you up to speed on the basic changes in mIRC with speech 0.7, after using the program you may find bugs in the code or perhaps even suggestions on how to make it better and easier to use.
+If so and you would like to send me an email you may sendmail to: zeknagus@hotmail.com or of course find me on BluFudge IRC network.
+
+We do support our users and have several ways of helping you, we have a #bugs reporting channel as well as our main #BluHelp channel for assistance.
+
+Thankyou and hopefully you find the new mIRC with speech script a good experience, it had been promised about a month earlier than its release time and thankyou for the wait.
+
+***
+Fudge
+IRC.BluFudge.COM
+***
+
+
+
